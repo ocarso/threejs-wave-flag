@@ -1,0 +1,11 @@
+{
+  "name": "threejs-wave-flag",
+  "version": "1.0.0",
+  "description": "A waving flag in Three.js using sine-wave vertex displacement.",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "node src/wave.test.mjs"
+  },
+  "license": "MIT"
+}
